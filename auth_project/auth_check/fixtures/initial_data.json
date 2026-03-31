@@ -1,0 +1,27 @@
+[
+  {
+    "model": "access_control.role",
+    "pk": 1,
+    "fields": {"name": "admin", "description": "Full system access"}
+  },
+  {
+    "model": "access_control.role",
+    "pk": 2,
+    "fields": {"name": "manager", "description": "Can manage all resources"}
+  },
+  {
+    "model": "access_control.role",
+    "pk": 3,
+    "fields": {"name": "user", "description": "Regular user with limited access"}
+  },
+  {
+    "model": "access_control.businesselement",
+    "pk": 1,
+    "fields": {"name": "Products", "resource_name": "products", "description": "Product catalog"}
+  },
+  {
+    "model": "access_control.businesselement",
+    "pk": 2,
+    "fields": {"name": "Orders", "resource_name": "orders", "description": "Order management"}
+  }
+]
